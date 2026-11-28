@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Homebrew formulae for [CMD+RVL](https://github.com/cmdrvl) tools.
+Homebrew formulae for [CMD+RVL](https://github.com/cmdrvl) tools. For AI coding agents, see the [Agent Operator Guide (`AGENT_PROMPT.md`)](https://github.com/cmdrvl/.github/blob/main/profile/AGENT_PROMPT.md) for CLI contracts, authored input shapes, exit codes, and refusal recovery.
 
 ## Install
 
