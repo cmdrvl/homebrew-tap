@@ -13,7 +13,7 @@ brew install cmdrvl/tap/{shape,rvl,verify,cmdrvl-hash,cmdrvl-benchmark,assess,ve
 Full set:
 
 ```bash
-brew install cmdrvl/tap/{airlock,assess,canon,cmdrvl-benchmark,cmdrvl-hash,decoding,fingerprint,lock,pack,profile,redline,rvl,shape,twinning,vacuum,veil,verify}
+brew install cmdrvl/tap/{airlock,assess,canon,cmdrvl-benchmark,cmdrvl-hash,coverage,decoding,fingerprint,lock,pack,profile,redline,rvl,shape,twinning,vacuum,veil,verify}
 ```
 
 These formula names were checked against `Formula/*.rb`, `brew info`, and
@@ -35,6 +35,7 @@ not rename the installed binaries. `vacuum` also installs `s3-to-vacuum`, and
 | [canon](https://github.com/cmdrvl/canon) | `canon` | — | Resolve messy identifiers to canonical IDs using versioned registries |
 | [cmdrvl-benchmark](https://github.com/cmdrvl/benchmark) | `benchmark` | `benchmark` | Gold-set scoring for extraction pipelines |
 | [cmdrvl-hash](https://github.com/cmdrvl/hash) | `hashbytes` | `hash` | Streaming content hashing for JSONL manifest records |
+| [coverage](https://github.com/cmdrvl/coverage) | `coverage` | — | Population coverage and statistical adequacy of observed records |
 | [decoding](https://github.com/cmdrvl/decoding) | `decoding` | — | Deterministic convergence engine for legacy-system archaeology |
 | [fingerprint](https://github.com/cmdrvl/fingerprint) | `fingerprint` | — | Determine whether an artifact matches a known template |
 | [lock](https://github.com/cmdrvl/lock) | `lock` | — | Pin artifacts, fingerprints, and tool versions into a self-hashed dataset lockfile |
