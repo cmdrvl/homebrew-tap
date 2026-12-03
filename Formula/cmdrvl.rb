@@ -4,34 +4,39 @@
 class Cmdrvl < Formula
   desc "One CLI for deterministic CMD+RVL data workflows"
   homepage "https://github.com/cmdrvl/cmdrvl"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/cmdrvl/cmdrvl/releases/download/v0.1.0/cmdrvl-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "2546829b4c95920805b15952b90c38b46b1eafba12379bbee51388cc1ac7be30"
+      url "https://github.com/cmdrvl/cmdrvl/releases/download/v0.2.0/cmdrvl-v0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8726292b20a7dbe2088d4075016b2b3ea054e99cbe4ab7df2ea59c92b3636a9b"
     end
     on_intel do
-      url "https://github.com/cmdrvl/cmdrvl/releases/download/v0.1.0/cmdrvl-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "a55f45af08e07032f448d6fe2b2bf81fc5fba10485aec931ffe5e284ac18f1de"
+      url "https://github.com/cmdrvl/cmdrvl/releases/download/v0.2.0/cmdrvl-v0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "a8057eae24e8597d22898ce093c0d523a7a7cf4cbcf7770ebb38f3c3cc451188"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cmdrvl/cmdrvl/releases/download/v0.1.0/cmdrvl-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b5af5a3930d941de8b5a8cbe8c69ec4b47fdd901ce615bbedef709074c0ef7cc"
+      url "https://github.com/cmdrvl/cmdrvl/releases/download/v0.2.0/cmdrvl-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c1aac6c4ab9e24081625629e73798da533f54e3938024a7f8ffaf5f837abe9fe"
     end
     on_intel do
-      url "https://github.com/cmdrvl/cmdrvl/releases/download/v0.1.0/cmdrvl-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "483c2e70f3984155c100bb4019da51bbd62f159eb990f6835a97cd4148eb7b94"
+      url "https://github.com/cmdrvl/cmdrvl/releases/download/v0.2.0/cmdrvl-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f9a3a8b18e27ae5472c6d5342f3b3e45ba901c50c8c7ca476bb9be5d05305377"
     end
   end
 
+  depends_on "cmdrvl/tap/chart"
+  depends_on "cmdrvl/tap/coverage"
+  depends_on "cmdrvl/tap/lock"
+  depends_on "cmdrvl/tap/profile"
   depends_on "cmdrvl/tap/redline"
   depends_on "cmdrvl/tap/rvl"
   depends_on "cmdrvl/tap/shape"
+  depends_on "cmdrvl/tap/verify"
 
   def install
     bin.install "cmdrvl"
