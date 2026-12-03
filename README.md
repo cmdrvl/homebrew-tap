@@ -6,6 +6,8 @@ Homebrew formulae for [CMD+RVL](https://github.com/cmdrvl) tools. For AI coding 
 
 ```bash
 brew tap cmdrvl/tap
+# Unified comparison CLI with shape, rvl, and redline
+brew install cmdrvl/tap/cmdrvl
 # Core comparison, validation, and boundary tools
 brew install cmdrvl/tap/{shape,rvl,verify,cmdrvl-hash,cmdrvl-benchmark,assess,veil,airlock}
 ```
@@ -13,7 +15,7 @@ brew install cmdrvl/tap/{shape,rvl,verify,cmdrvl-hash,cmdrvl-benchmark,assess,ve
 Full set:
 
 ```bash
-brew install cmdrvl/tap/{airlock,assess,canon,chart,cmdrvl-benchmark,cmdrvl-hash,coverage,decoding,fingerprint,lock,pack,portal,profile,redline,rvl,shape,twinning,vacuum,veil,verify}
+brew install cmdrvl/tap/{airlock,assess,canon,chart,cmdrvl,cmdrvl-benchmark,cmdrvl-hash,coverage,decoding,fingerprint,lock,pack,portal,profile,redline,rvl,shape,twinning,vacuum,veil,verify}
 ```
 
 These formula names were checked against `Formula/*.rb`, `brew info`, and
@@ -34,6 +36,7 @@ not rename the installed binaries. `vacuum` also installs `s3-to-vacuum`, and
 | [assess](https://github.com/cmdrvl/assess) | `assess` | — | Deterministic decision classification over a spine evidence bundle |
 | [canon](https://github.com/cmdrvl/canon) | `canon` | — | Resolve messy identifiers to canonical IDs using versioned registries |
 | [chart](https://github.com/cmdrvl/chart) | `chart` | — | Render charts from a table, audit SVG geometry and verify published images |
+| [cmdrvl](https://github.com/cmdrvl/cmdrvl) | `cmdrvl` | — | Compare tables and documents through one CLI |
 | [cmdrvl-benchmark](https://github.com/cmdrvl/benchmark) | `benchmark` | `benchmark` | Gold-set scoring for extraction pipelines |
 | [cmdrvl-hash](https://github.com/cmdrvl/hash) | `hashbytes` | `hash` | Streaming content hashing for JSONL manifest records |
 | [coverage](https://github.com/cmdrvl/coverage) | `coverage` | — | Population coverage and statistical adequacy of observed records |
