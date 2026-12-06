@@ -8,23 +8,23 @@ class Redline < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cmdrvl/redline/releases/download/v0.1.0/redline-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "592ba9c703bebb690144cc26e58b0b0b4fc4bef2cef8d8cbe81d898e33213684"
+      url "https://github.com/cmdrvl/redline/releases/download/v0.1.1/redline-v0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "85e9982871f5182a6b88d7d4d13f67851e7140c2b798f813db0947fa3e948b44"
     end
     on_intel do
-      url "https://github.com/cmdrvl/redline/releases/download/v0.1.0/redline-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "5b54128cac5caa68415e6f042a5535201787941418708b7501b878b6da8fda8e"
+      url "https://github.com/cmdrvl/redline/releases/download/v0.1.1/redline-v0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "96f2e742c74f95c5025570cebf3f1cab509988441195deca454294bd460addcb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cmdrvl/redline/releases/download/v0.1.0/redline-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0c2d850a768a1b5b5a0dd4bd99956416299552741bc3d70591e4f06c75b7b2fb"
+      url "https://github.com/cmdrvl/redline/releases/download/v0.1.1/redline-v0.1.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "afbe36d049b1a2bfd2fcc0fce82255e788b2cce90e321a498ff6db18e93c4f20"
     end
     on_intel do
-      url "https://github.com/cmdrvl/redline/releases/download/v0.1.0/redline-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0d95ded3869c32edabf57500f8ce46b088d5865806deaf6c08b0340bfd85312a"
+      url "https://github.com/cmdrvl/redline/releases/download/v0.1.1/redline-v0.1.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "86b800fe09ee76e4ca614a5c727d16178d040238a82cd2dd68701b0ba26c8677"
     end
   end
 
