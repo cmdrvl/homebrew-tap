@@ -8,23 +8,23 @@ class Decoding < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cmdrvl/decoding/releases/download/v0.6.0/decoding-v0.6.0-aarch64-apple-darwin.tar.gz"
-      sha256 "e25a9360b0df52d93d27aee2c541acc09bfdac96079c7b9e0e99b29a5e54fd90"
+      url "https://github.com/cmdrvl/decoding/releases/download/v0.7.0/decoding-v0.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "586eb93d7f89019a7c428f3de26486a1ffd6399e08e3fabfc770a26a76ba5769"
     end
     on_intel do
-      url "https://github.com/cmdrvl/decoding/releases/download/v0.6.0/decoding-v0.6.0-x86_64-apple-darwin.tar.gz"
-      sha256 "b1d8fe04540800b36b92843bc11e65bbd6bae4330a6f9c9a36e2cb13b8fdc8a6"
+      url "https://github.com/cmdrvl/decoding/releases/download/v0.7.0/decoding-v0.7.0-x86_64-apple-darwin.tar.gz"
+      sha256 "6a571150e7ff842ed1736dad72a5850a13958baaa742a0e5bfb8ac03aebf9f1c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cmdrvl/decoding/releases/download/v0.6.0/decoding-v0.6.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1e8808e7555ab48a3a09d087330f6ba430eaf4898f74900b092b743880e51106"
+      url "https://github.com/cmdrvl/decoding/releases/download/v0.7.0/decoding-v0.7.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7932f157ded5ab07cdece2b7defc11f2241965549ce9d7815cb52e7db4485b1e"
     end
     on_intel do
-      url "https://github.com/cmdrvl/decoding/releases/download/v0.6.0/decoding-v0.6.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "48dbc79dd53fd7cadf8e479216ce074383c9bfcc0b377ff223f29d99904f6c44"
+      url "https://github.com/cmdrvl/decoding/releases/download/v0.7.0/decoding-v0.7.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "66c9ffd059a15c9d02d14221968e1689f29af6c8dc579ce5ac89a7101b6185b3"
     end
   end
 
