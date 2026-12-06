@@ -8,23 +8,23 @@ class Rvl < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cmdrvl/rvl/releases/download/v0.11.0/rvl-v0.11.0-aarch64-apple-darwin.tar.gz"
-      sha256 "5f1dfa55ca40f350e75efe90d3fcfb9a6637f0427f8d2ec22858b85e2fab58b0"
+      url "https://github.com/cmdrvl/rvl/releases/download/v0.12.0/rvl-v0.12.0-aarch64-apple-darwin.tar.gz"
+      sha256 "20bc466f7d51303eadf133e496bbedf8ab172cdc5d8492a73428891626ad6017"
     end
     on_intel do
-      url "https://github.com/cmdrvl/rvl/releases/download/v0.11.0/rvl-v0.11.0-x86_64-apple-darwin.tar.gz"
-      sha256 "a3281c2e8c5f1664d8671bb5f6c29f51643b66ba2b382096060408a75e88ac11"
+      url "https://github.com/cmdrvl/rvl/releases/download/v0.12.0/rvl-v0.12.0-x86_64-apple-darwin.tar.gz"
+      sha256 "1a97e11f33543312c1cc5b19b9794bbe9a5de73230cf9addc08c5df06062e285"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cmdrvl/rvl/releases/download/v0.11.0/rvl-v0.11.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c341a8148deb121744c208e1fb799246db78fa11a5268348760bd7f18974ec73"
+      url "https://github.com/cmdrvl/rvl/releases/download/v0.12.0/rvl-v0.12.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a676dea848f8f7b9d1f2e4350e3d08162ce855478009743acfd5465362ec9e22"
     end
     on_intel do
-      url "https://github.com/cmdrvl/rvl/releases/download/v0.11.0/rvl-v0.11.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "23917dac34e41966383745bba55194ecff87ae6d9660701618a1b8777fb425ef"
+      url "https://github.com/cmdrvl/rvl/releases/download/v0.12.0/rvl-v0.12.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1fcc64afa39c50058fef70cfdf6af0d8755e26f01402cab5198e3cb217fe4706"
     end
   end
 
