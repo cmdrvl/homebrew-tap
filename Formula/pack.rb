@@ -8,22 +8,22 @@ class Pack < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cmdrvl/pack/releases/download/v0.9.0/pack-0.9.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f93816d4e2f0d92db1e02322b8ab5d91078bbc3691fadc35e1a2d60c3c020c2b"
+      url "https://github.com/cmdrvl/pack/releases/download/v0.10.0/pack-0.10.0-aarch64-apple-darwin.tar.gz"
+      sha256 "473012bbac321284a5e05e5e64956bbc77945e66d7a4af18c6467a3f7b5bf463"
     end
     on_intel do
-      url "https://github.com/cmdrvl/pack/releases/download/v0.9.0/pack-0.9.0-x86_64-apple-darwin.tar.gz"
-      sha256 "23c6b0ad9f9be350152c77612de7a5d1419bdfca3f4312a787099380f028bf79"
+      url "https://github.com/cmdrvl/pack/releases/download/v0.10.0/pack-0.10.0-x86_64-apple-darwin.tar.gz"
+      sha256 "b23dad347a2cd6ba2646805521b244a936aa8064c246adef63f3ccdc55646ef3"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/cmdrvl/pack/releases/download/v0.9.0/pack-0.9.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a060c3172a946d4fa1109a6b70dbfc40d949ea0fe58cc010d046cea8a178d82e"
+      url "https://github.com/cmdrvl/pack/releases/download/v0.10.0/pack-0.10.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "68cbe158fa15d0d3a559cc48193c11f6e2497569d59e4cc8ce50366e312e40cd"
     end
     on_intel do
-      url "https://github.com/cmdrvl/pack/releases/download/v0.9.0/pack-0.9.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1ff9bc93d47cf7d9d3b8e9dd493e0265eadad0edb731752e37e559b7e1b32147"
+      url "https://github.com/cmdrvl/pack/releases/download/v0.10.0/pack-0.10.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0e7c194236e8144ed7292dac0469a6be453d8d182c82a552d450fb5b73c9f07d"
     end
   end
 
