@@ -8,22 +8,22 @@ class Verify < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cmdrvl/verify/releases/download/v0.10.0/verify-v0.10.0-aarch64-apple-darwin.tar.gz"
-      sha256 "bbd377964a7aeef2607f3e0c961c1b4a764ade4e6a742c04afba52e6e0776669"
+      url "https://github.com/cmdrvl/verify/releases/download/v0.10.1/verify-v0.10.1-aarch64-apple-darwin.tar.gz"
+      sha256 "4fd3b56f9e4aef588473379b7faaea99d8f3166ee91e328847fe17209840b9e2"
     end
     on_intel do
-      url "https://github.com/cmdrvl/verify/releases/download/v0.10.0/verify-v0.10.0-x86_64-apple-darwin.tar.gz"
-      sha256 "13026a4151b53b5d1fd3b8a15132414ac60b343f8914a74d39b603a2c01b8de3"
+      url "https://github.com/cmdrvl/verify/releases/download/v0.10.1/verify-v0.10.1-x86_64-apple-darwin.tar.gz"
+      sha256 "a69085f52ba2e58772bf391397a72013644f34cf997f5d8fd9b46891b164b9fe"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/cmdrvl/verify/releases/download/v0.10.0/verify-v0.10.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8ff20a385c5ee888b9ebdd87c3be4ebf6fc800489937b40f14858a9201390d17"
+      url "https://github.com/cmdrvl/verify/releases/download/v0.10.1/verify-v0.10.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "110079fefd6629043bf62f360c365e957eb331c5366f5b2a4f412fcabf2ebd43"
     end
     on_intel do
-      url "https://github.com/cmdrvl/verify/releases/download/v0.10.0/verify-v0.10.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8f9fd50cad745ace47586a0920ca131ccff1cb31e06fb7b7d8775c2dc2ad0426"
+      url "https://github.com/cmdrvl/verify/releases/download/v0.10.1/verify-v0.10.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f1f14851b95522861164e1c0d2ee0fe8e3a40950dc747a09eda01e524114ca2a"
     end
   end
 
