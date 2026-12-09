@@ -8,22 +8,22 @@ class CmdrvlBenchmark < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cmdrvl/benchmark/releases/download/v0.5.1/benchmark-v0.5.1-aarch64-apple-darwin.tar.gz"
-      sha256 "f5721d35015c0cf5966648b5ced613b21a83bb0029a196274948c5dc524171ce"
+      url "https://github.com/cmdrvl/benchmark/releases/download/v0.6.0/benchmark-v0.6.0-aarch64-apple-darwin.tar.gz"
+      sha256 "551465edb72aabf6d0fde4d1d6ce02c5ed2840c1999518c7a1a0f17113f19852"
     end
     on_intel do
-      url "https://github.com/cmdrvl/benchmark/releases/download/v0.5.1/benchmark-v0.5.1-x86_64-apple-darwin.tar.gz"
-      sha256 "4ace4cded29b5247876f079ef40be5bd292e83d746a4bf30789ad3a41918ed81"
+      url "https://github.com/cmdrvl/benchmark/releases/download/v0.6.0/benchmark-v0.6.0-x86_64-apple-darwin.tar.gz"
+      sha256 "e43e856717adb2fc8f30af71c21687eea371c7564faebb721e3a16fb570ca4a1"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/cmdrvl/benchmark/releases/download/v0.5.1/benchmark-v0.5.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ef1239366a19f45b6de4a5a4f380aeb05fb5526b3f95db3a0789a1b04ca70a72"
+      url "https://github.com/cmdrvl/benchmark/releases/download/v0.6.0/benchmark-v0.6.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "423f9bd27e0ab8d450da050aebdf69dd3c782cc215a2c93a0919439f6daf7eec"
     end
     on_intel do
-      url "https://github.com/cmdrvl/benchmark/releases/download/v0.5.1/benchmark-v0.5.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "83059a40ce0ddaf2616f91fc22e682d984050194b02188b00cfdf73f19d7ec87"
+      url "https://github.com/cmdrvl/benchmark/releases/download/v0.6.0/benchmark-v0.6.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "25af5ebac102da17c5f5a22561e28a799cb79a3798c70fac202a9ca0210dba53"
     end
   end
 
