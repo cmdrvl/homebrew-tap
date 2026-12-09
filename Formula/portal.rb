@@ -1,27 +1,27 @@
 class Portal < Formula
   desc "Compile boundary policies and replay decisions offline"
   homepage "https://github.com/cmdrvl/portal"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
   depends_on "gmp"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/cmdrvl/portal/releases/download/v0.1.0/portal-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "4c4cd292d07f79e0735c5b6c3cbba8864cc8d9204ec58a4f0f975ac9f2f25b5e"
+      url "https://github.com/cmdrvl/portal/releases/download/v0.2.0/portal-0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "ab9729905287300dd5b87c363e8fe1a08b1b3a0309f1ad04b98cc918ed1da111"
     else
-      url "https://github.com/cmdrvl/portal/releases/download/v0.1.0/portal-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "d87ebcf43f2f8ffb52339a9e45cdf8b932c7e0257a00c6c25a8c25406ec19634"
+      url "https://github.com/cmdrvl/portal/releases/download/v0.2.0/portal-0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "8b76abe37b118c4c6c62a33b7af02198543083aa9bd1e888dac0a41d4ceecb8e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/cmdrvl/portal/releases/download/v0.1.0/portal-0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "096c8942ae5c38a5b6385ef581bd4d4c062c15f98de8c4e02c109bc0ad49178f"
+      url "https://github.com/cmdrvl/portal/releases/download/v0.2.0/portal-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4eeca63f08f5d5087433b5003397920d452eef63994f37108baaf2c005deea7d"
     else
-      url "https://github.com/cmdrvl/portal/releases/download/v0.1.0/portal-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "560b87abbb02ad39712e34500af1dc89c2ba3c808b34c1090444850b72e3f3da"
+      url "https://github.com/cmdrvl/portal/releases/download/v0.2.0/portal-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7ae150ae17e8547a00376347d28fc2ecfcf87f2a2d74e95978585755aa049b85"
     end
   end
 
