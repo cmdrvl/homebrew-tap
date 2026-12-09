@@ -4,29 +4,29 @@
 class Twinning < Formula
   desc "Runnable twins of Postgres, REST, and Snowflake contracts, with an MCP server"
   homepage "https://cmdrvl.com/twinning/"
-  version "0.11.2"
+  version "0.11.3"
   license "MIT"
 
 
   on_macos do
     on_arm do
-      url "https://github.com/cmdrvl/twinning/releases/download/v0.11.2/twinning-v0.11.2-aarch64-apple-darwin.tar.gz"
-      sha256 "af947b6836ffecc8950be66bfa8d127a1484f2525301909e0a014694be154280"
+      url "https://github.com/cmdrvl/twinning/releases/download/v0.11.3/twinning-v0.11.3-aarch64-apple-darwin.tar.gz"
+      sha256 "596ea4ca94c6ac22e86d0d7f842769e181b4cc4ddbdad8dc32c8058dd39e25f6"
     end
     on_intel do
-      url "https://github.com/cmdrvl/twinning/releases/download/v0.11.2/twinning-v0.11.2-x86_64-apple-darwin.tar.gz"
-      sha256 "0165d67b7f6a37f8a105a0ca766c988042d98567b9a97a960fb4883fb74e8d4c"
+      url "https://github.com/cmdrvl/twinning/releases/download/v0.11.3/twinning-v0.11.3-x86_64-apple-darwin.tar.gz"
+      sha256 "9649a7b07b413696c9e666c86e12952b57ce0da11d4b01960f4fae76cec6b24a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cmdrvl/twinning/releases/download/v0.11.2/twinning-v0.11.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4f840fca99ba78b5c4ee5657ad6b77a064294d74e36c17e5715cce9d81b020d0"
+      url "https://github.com/cmdrvl/twinning/releases/download/v0.11.3/twinning-v0.11.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ef9e485d642394bbb0c03a1480101505bd0f613724d6ea346e9956926fa500b4"
     end
     on_intel do
-      url "https://github.com/cmdrvl/twinning/releases/download/v0.11.2/twinning-v0.11.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d0d950d4f1324c790a37bc27181300070ab0e820531b73b8317f3c5b2a6e86dd"
+      url "https://github.com/cmdrvl/twinning/releases/download/v0.11.3/twinning-v0.11.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d1b307d98e245cc6f89ecc559f75368674a4274d8fddb4e5e35a3779dad703c1"
     end
   end
 
