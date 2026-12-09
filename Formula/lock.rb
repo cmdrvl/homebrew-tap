@@ -8,21 +8,21 @@ class Lock < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/cmdrvl/lock/releases/download/v0.7.1/lock-0.7.1-aarch64-apple-darwin.tar.gz"
-      sha256 "29299448ba734f87374f55cba2f6fb283e0980dfd48b2c339a95fdf573d6436e"
+      url "https://github.com/cmdrvl/lock/releases/download/v0.8.0/lock-0.8.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8794703907947f5000ddb76ba1908c8310b18260cde4fc04e201cf29890eb502"
     else
-      url "https://github.com/cmdrvl/lock/releases/download/v0.7.1/lock-0.7.1-x86_64-apple-darwin.tar.gz"
-      sha256 "673b15896f4fd14328365c9184789f1baef48d4a51078d5b2e66ae05acc1227b"
+      url "https://github.com/cmdrvl/lock/releases/download/v0.8.0/lock-0.8.0-x86_64-apple-darwin.tar.gz"
+      sha256 "7cb34430fde6b563fe61365de0bc9f1c8213abb0eebe20776852fe396579698d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/cmdrvl/lock/releases/download/v0.7.1/lock-0.7.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8e442e41bf6aab166291c762939872de7dc9bbe78d026234e1883cff7f343a86"
+      url "https://github.com/cmdrvl/lock/releases/download/v0.8.0/lock-0.8.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ae90338570113cb7dec7cadc5f3d2e254e9146e6be82b915b9ed60527eeb9c65"
     else
-      url "https://github.com/cmdrvl/lock/releases/download/v0.7.1/lock-0.7.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3598ad62919362b0e7344b05f4d00ecbb7e381efc39badb197d44fb3c4a0ae80"
+      url "https://github.com/cmdrvl/lock/releases/download/v0.8.0/lock-0.8.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e6da7b0b4be5712f2f1b59152ad60661256353395f5c0ad4d2f707ee39488231"
     end
   end
 
