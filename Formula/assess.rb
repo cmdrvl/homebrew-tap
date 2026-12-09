@@ -8,22 +8,22 @@ class Assess < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cmdrvl/assess/releases/download/v0.4.1/assess-v0.4.1-aarch64-apple-darwin.tar.gz"
-      sha256 "07a7e609155e78c773e7083288409cd40d0526ba8364935515861bb5a2af3310"
+      url "https://github.com/cmdrvl/assess/releases/download/v0.5.0/assess-v0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "4645451b3ce5d068768895592595cff8a1af72b7f2354742bcfcf4fa10fd515c"
     end
     on_intel do
-      url "https://github.com/cmdrvl/assess/releases/download/v0.4.1/assess-v0.4.1-x86_64-apple-darwin.tar.gz"
-      sha256 "9193d0cf5ed3c5e907c756362fe06cb48da9f8ab9d628101e54445e1bd10b562"
+      url "https://github.com/cmdrvl/assess/releases/download/v0.5.0/assess-v0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "5d31e47bc63f5e226cd01c5b77c1b7eadcf76fcba6674f65c3621b340d7f3b73"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/cmdrvl/assess/releases/download/v0.4.1/assess-v0.4.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e4f25099d021098a7a331ba1d9366a9538b47b08b97bf27b105fe75d7d969b73"
+      url "https://github.com/cmdrvl/assess/releases/download/v0.5.0/assess-v0.5.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "64539f755d14583571fcc85bf7881ee5ae8e3e38ccde20aa32eb613dfbfa3a65"
     end
     on_intel do
-      url "https://github.com/cmdrvl/assess/releases/download/v0.4.1/assess-v0.4.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "19c1e04554e03ea9a1b4de3bffc29ed3152799682d64b73f0dc21d02e57b51e8"
+      url "https://github.com/cmdrvl/assess/releases/download/v0.5.0/assess-v0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "12fc99f7e737ba123c212f1a2f3d5d490350d42d0eefc2a3e17c53041ee6667e"
     end
   end
 
