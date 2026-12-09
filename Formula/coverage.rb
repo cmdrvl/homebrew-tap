@@ -8,23 +8,23 @@ class Coverage < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cmdrvl/coverage/releases/download/v0.4.0/coverage-v0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "936ebaaed95212ba94ae414d9e52c6d074ae6d64c4f0c787e2820254bac45b51"
+      url "https://github.com/cmdrvl/coverage/releases/download/v0.5.0/coverage-v0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "883d836999aa0284532517d3b9410a70016509e5a1f176efd05156670fbb1898"
     end
     on_intel do
-      url "https://github.com/cmdrvl/coverage/releases/download/v0.4.0/coverage-v0.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f087e621dcdfbbf288c1eb918f7a5f3a65c7784359df55d221ec2e268d322628"
+      url "https://github.com/cmdrvl/coverage/releases/download/v0.5.0/coverage-v0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "24ae91a19f1c15176649b4666f92497d2eb59fcb8db132841e86fb6785c22dd9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cmdrvl/coverage/releases/download/v0.4.0/coverage-v0.4.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "58147c77e9f9b34ccbf508bc615c06d0f702e2abed3d716472c8a3b0e9e71684"
+      url "https://github.com/cmdrvl/coverage/releases/download/v0.5.0/coverage-v0.5.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8e1e0cf6791efca9a98f00ea7aab86d6b7cc191b955d88a1b476c0d7c71f19b1"
     end
     on_intel do
-      url "https://github.com/cmdrvl/coverage/releases/download/v0.4.0/coverage-v0.4.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d3b5e23fdfeb857c7d53918905c2159b7faf28cdac2427258471e1000c51e9ba"
+      url "https://github.com/cmdrvl/coverage/releases/download/v0.5.0/coverage-v0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c853b17d813ba196b89c720fadf1985dfcf35398b8e4d4de152da7914eec2e05"
     end
   end
 
