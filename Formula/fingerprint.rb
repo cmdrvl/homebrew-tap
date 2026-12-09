@@ -5,23 +5,23 @@ class Fingerprint < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cmdrvl/fingerprint/releases/download/v0.14.1/fingerprint-v0.14.1-aarch64-apple-darwin.tar.gz"
-      sha256 "ed852f5d95c8cd4d0237811040d9357f0fbf7d28eb096c49fbfa9b85bf9c1c73"
+      url "https://github.com/cmdrvl/fingerprint/releases/download/v0.15.0/fingerprint-v0.15.0-aarch64-apple-darwin.tar.gz"
+      sha256 "e5b19a7817cb9cce51a8cbe834159b8dc18d0570c1b3dc59a60ee401a2deab3c"
     end
     on_intel do
-      url "https://github.com/cmdrvl/fingerprint/releases/download/v0.14.1/fingerprint-v0.14.1-x86_64-apple-darwin.tar.gz"
-      sha256 "35d19cafaee94a41c1e3ede56b5106418717bd3ded2d2e4c12c627c98b97bcd8"
+      url "https://github.com/cmdrvl/fingerprint/releases/download/v0.15.0/fingerprint-v0.15.0-x86_64-apple-darwin.tar.gz"
+      sha256 "f86b8e760a8e66ac0fdf48127671b53b950ef9d16c06aa639c14624053f88675"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cmdrvl/fingerprint/releases/download/v0.14.1/fingerprint-v0.14.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "85e4a4ae74199227045695fc5c8f4ed20a25d405f8dbd697936860c4f6f12535"
+      url "https://github.com/cmdrvl/fingerprint/releases/download/v0.15.0/fingerprint-v0.15.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "96e6e5361b9959d742fffb1adf6dd7f9c02df99064a7138cc374ed477ec4af43"
     end
     on_intel do
-      url "https://github.com/cmdrvl/fingerprint/releases/download/v0.14.1/fingerprint-v0.14.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "390063fd9ddd0f3ccdf455be05737bb86c19e274aa286eecc5631aa762bead94"
+      url "https://github.com/cmdrvl/fingerprint/releases/download/v0.15.0/fingerprint-v0.15.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1f268d242359d897d008ecd81765ff35572d79da9d6aec858f9dfb317d2ccdfd"
     end
   end
 
