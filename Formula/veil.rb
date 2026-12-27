@@ -1,30 +1,30 @@
 class Veil < Formula
   desc "Data exfiltration guard for AI coding agents"
   homepage "https://github.com/cmdrvl/veil"
-  version "0.8.0"
+  version "0.8.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/cmdrvl/veil/releases/download/v0.8.0/veil-v0.8.0-darwin-arm64.tar.gz"
-      sha256 "3b36d62d6ccde9f3518014fa39b7c1392208aac3e27c2f5117f9f2a15c9fc2b0"
+      url "https://github.com/cmdrvl/veil/releases/download/v0.8.1/veil-v0.8.1-darwin-arm64.tar.gz"
+      sha256 "e646dafcbfc68117e7f74d0b0c83b4a6e19f3d378b311ded4eabbd53ad3dac50"
     end
 
     on_intel do
-      url "https://github.com/cmdrvl/veil/releases/download/v0.8.0/veil-v0.8.0-darwin-x86_64.tar.gz"
-      sha256 "a2580873289846c3df49e0595faed7221e873aaaa84693627381b02bd3019e4c"
+      url "https://github.com/cmdrvl/veil/releases/download/v0.8.1/veil-v0.8.1-darwin-x86_64.tar.gz"
+      sha256 "b4aeabbc0b80fd66de5f49833c95b8ab4ad0d3879b9c84a8886d52678951e30b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cmdrvl/veil/releases/download/v0.8.0/veil-v0.8.0-linux-arm64.tar.gz"
-      sha256 "bccc1aed2df593c1217e34fb068a093505ad04246e39fec1c5922c1c2df7e61e"
+      url "https://github.com/cmdrvl/veil/releases/download/v0.8.1/veil-v0.8.1-linux-arm64.tar.gz"
+      sha256 "b352a26dd5c48b92c9b6db909f9b9d533c01183edff41269a3103eec3bb4a163"
     end
 
     on_intel do
-      url "https://github.com/cmdrvl/veil/releases/download/v0.8.0/veil-v0.8.0-linux-x86_64.tar.gz"
-      sha256 "599e7dab69b1192a2ec4d745b8f5bc72da6d689fb9fd664518b4a58dfb8e0e05"
+      url "https://github.com/cmdrvl/veil/releases/download/v0.8.1/veil-v0.8.1-linux-x86_64.tar.gz"
+      sha256 "984900ef9d189c83cfb4241c47752eae5dba865f71159de086c24611b5227162"
     end
   end
 
