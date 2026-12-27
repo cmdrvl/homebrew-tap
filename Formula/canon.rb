@@ -8,22 +8,22 @@ class Canon < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cmdrvl/canon/releases/download/v0.28.0/canon-v0.28.0-aarch64-apple-darwin.tar.gz"
-      sha256 "0022a93ece951470309a2e68788a8985d480eb5b882460e123198d670777bf26"
+      url "https://github.com/cmdrvl/canon/releases/download/v0.29.0/canon-v0.29.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8d51b8ef0688347c76e73a7a432824fb3126252ecc131617688709fe7fcc4681"
     end
     on_intel do
-      url "https://github.com/cmdrvl/canon/releases/download/v0.28.0/canon-v0.28.0-x86_64-apple-darwin.tar.gz"
-      sha256 "8826329efd7d43b9a0a3bda329f7ef793ee1d97391c45d84dfab1f7bfbaa58b6"
+      url "https://github.com/cmdrvl/canon/releases/download/v0.29.0/canon-v0.29.0-x86_64-apple-darwin.tar.gz"
+      sha256 "11672629c355a095e52f28e0d7be22a3a9d65bc75824bedb284e57191ac1575e"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/cmdrvl/canon/releases/download/v0.28.0/canon-v0.28.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d86eae835a120baa6b69c3b4e201a7f28e350f4385601e3235bd4526e3dcf443"
+      url "https://github.com/cmdrvl/canon/releases/download/v0.29.0/canon-v0.29.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d4d85bf40ad119d146a771e97ec5bc3b94d94918c6e5736aa4daec1c9eb89076"
     end
     on_intel do
-      url "https://github.com/cmdrvl/canon/releases/download/v0.28.0/canon-v0.28.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3fa75f3ed6e2f1dac0c4930c796134fe9679842c2fb70cdc7fb1be15e52e2377"
+      url "https://github.com/cmdrvl/canon/releases/download/v0.29.0/canon-v0.29.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "430ebb0d1b9264ca9b699f134af2f7727e891da7aa10bf6830cfcd094075420f"
     end
   end
 
